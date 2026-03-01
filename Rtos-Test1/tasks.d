@@ -1,0 +1,16 @@
+rtos-test1\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/tasks.c
+rtos-test1\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+rtos-test1\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+rtos-test1\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+rtos-test1\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+rtos-test1\tasks.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+rtos-test1\tasks.o: ../Core/Inc/FreeRTOSConfig.h
+rtos-test1\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+rtos-test1\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+rtos-test1\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+rtos-test1\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+rtos-test1\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+rtos-test1\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+rtos-test1\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+rtos-test1\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+rtos-test1\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h
